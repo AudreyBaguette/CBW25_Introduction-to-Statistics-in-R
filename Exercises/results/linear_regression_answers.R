@@ -10,7 +10,7 @@ library(tidyverse)
 ############################
 # Let's take the iris data set, and check if the petal length and width
 # follow a linear correlation
-ggplot(iris3) + geom_point(aes(Petal.Length, Petal.Width, col = Species))
+ggplot(iris) + geom_point(aes(Petal.Length, Petal.Width, col = Species))
 cor(iris$Petal.Length, iris$Petal.Width)
 # The data seems to be linearly correlated. The species have different ranges
 # of sizes, but they seem to all follow the same trend.

@@ -37,7 +37,7 @@ x3 <- rnorm(10000, mu1, sd1)
 x4 <- rnorm(10000, mu2, sd2)
 t.test(x3, x4)
 
-# 4- We can also do a one-sided test
+# 5- We can also do a one-sided test
 # Check if group2 is greater than group1 (aka the difference 1-2 is smaller)
 t.test(x1, x2, alternative = 'less')
 
